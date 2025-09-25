@@ -1,0 +1,106 @@
+/* Reset*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;    
+  display: flex;          /* Ativa o Flexbox */
+  /*justify-content: center;*/ /* Centraliza horizontalmente */
+  flex-direction: column;
+  align-items: center;     /* Centraliza verticalmente */
+  padding: 20px;
+  /*height: 100vh;*/ /* Altura da tela inteira */
+  /*margin: 0; */      
+  /*margin-top: -150px;*/  /*posição onde vai ficsar na tela do caregar imagens Escolher arquivo nenhum arquivo escolhido adicionar iamgem */  
+  min-height: 100vh;  
+  background-color: aquamarine;  
+}
+
+/* Estilo do título */
+h1 {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+/* Input e botão */
+#image-input,
+#add-button {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+
+#image-container {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* espaçamento entre as imagens */
+  padding: 20px;
+  background-color: khaki;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 1000px;
+  /*margin-left: auto;
+  margin-right: auto;*/
+}
+
+.image-preview-container {
+  position: relative;
+  width: 100%;
+  max-width: 150px;
+  /*display: inline-block;*/
+}
+
+.image-preview {
+  width: 100%;
+  aspect-ratio: 1 /1;
+  border-radius: 5px; 
+  object-fit: cover;
+  border: 1px solid #ccc;
+  padding: 5px;
+}
+
+.remove-button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.remove-button:hover {
+  background-color: darkred;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  #image-input,
+  #add-button {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+
+  .image-preview-container {
+    max-width: 120px;
+  }
+}
+
+
